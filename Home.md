@@ -4,4 +4,4 @@ Welcome to the ihiobd wiki, Bosenko!
 
 Репозиторий практических работ. Отчеты Кахуджи Дианы Тарек!
 
-- Отчет [пр_01-1](/practice/otcht-01-01.pdf);
+- Отчет [otcht-01-01.pdf](https://github.com/Drobilk/ihiobd/files/10764657/otcht-01-01.pdf)
